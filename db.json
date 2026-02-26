@@ -1,0 +1,13 @@
+{
+  "areas": [
+    { "id": 1, "name": "Mumbai", "totalCases": 50000, "vaccinated": 40000, "deaths": 1200 },
+    { "id": 2, "name": "Delhi", "totalCases": 42000, "vaccinated": 35000, "deaths": 900 },
+    { "id": 3, "name": "Bangalore", "totalCases": 30000, "vaccinated": 25000, "deaths": 500 }
+  ],
+  "persons": [
+    { "id": 1, "name": "Rahul", "age": 25, "disease": "Corona", "vaccinated": true, "area": "Mumbai" },
+    { "id": 2, "name": "Anita", "age": 45, "disease": "Corona", "vaccinated": false, "area": "Delhi" },
+    { "id": 3, "name": "Vikram", "age": 60, "disease": "Corona", "vaccinated": true, "area": "Bangalore" },
+    { "id": 4, "name": "Neha", "age": 30, "disease": "Corona", "vaccinated": false, "area": "Mumbai" }
+  ]
+}

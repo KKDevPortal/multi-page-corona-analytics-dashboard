@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Persons Data</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">🦠 Corona Analytics</div>
+      <div class="nav-links">
+        <a href="index.html">Dashboard</a>
+        <a href="persons.html" class="active">Persons</a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="table-card">
+        <div class="table-header">
+          <h2>Person Details</h2>
+          <input type="text" id="searchInput" placeholder="Search by name..." />
+        </div>
+
+        <div class="table-responsive">
+          <table id="personTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Disease</th>
+                <th>Vaccinated</th>
+                <th>Area</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/persons.js"></script>
+  </body>
+</html>

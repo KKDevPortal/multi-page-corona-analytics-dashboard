@@ -1,0 +1,20 @@
+{
+  "name": "multi-page-corona-analytics-dashboard",
+  "version": "1.0.0",
+  "description": "Multi-Page Corona Analytics Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KKDevPortal/multi-page-corona-analytics-dashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KKDevPortal/multi-page-corona-analytics-dashboard/issues"
+  },
+  "homepage": "https://github.com/KKDevPortal/multi-page-corona-analytics-dashboard#readme"
+}
