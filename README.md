@@ -165,14 +165,14 @@ This project is created for:
 ## 📸 Preview
 
 Dashboard:
+<img width="1908" height="273" alt="image" src="https://github.com/user-attachments/assets/b31223c6-6205-4386-bcd8-fae80a0c3c41" />
+<img width="1895" height="927" alt="image" src="https://github.com/user-attachments/assets/f4c96e5d-989e-42d7-bf2b-d8f7343e0132" />
 
-* Summary cards
-* Bar & Pie charts
 
 Persons Page:
 
-* Searchable responsive table
-* Vaccination badge indicators
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b5c12120-bd4e-4544-a249-006345ac6770" />
+
 
 ---
 
